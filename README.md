@@ -1,4 +1,4 @@
-# Estudios de vivienda: Uruguay (1210 estudios abiertos de Aptología)
+# Estudios de vivienda: Uruguay (1211 estudios abiertos de Aptología)
 
 Estudios originales de [Aptología](https://www.aptologia.com) con datos abiertos (CC BY 4.0). Sitio: https://elbroker.github.io/aptologia-estudios-uruguay-f3584/
 
@@ -986,6 +986,7 @@ Estudios originales de [Aptología](https://www.aptologia.com) con datos abierto
 | [Venta en Portezuelo, Punta del Este (Uruguay): precio mediano US$ 300.000 y US$ 2.543 por m² (diciembre de 2026)](https://elbroker.github.io/aptologia-estudios-uruguay-f3584/indice-precios-venta-portezuelo-punta-del-este-uruguay.html) | <https://www.aptologia.com/estudios/indice-precios-venta-portezuelo-punta-del-este-uruguay> |
 | [Venta en Prado, Montevideo (Uruguay) por número de habitaciones: de US$ 137.415 (estudio o 1 habitación) a US$ 392.500 (4 o más habitaciones) (diciembre de 2026](https://elbroker.github.io/aptologia-estudios-uruguay-f3584/precio-por-habitaciones-venta-prado-montevideo-uruguay.html) | <https://www.aptologia.com/estudios/precio-por-habitaciones-venta-prado-montevideo-uruguay> |
 | [Venta en Prado, Montevideo (Uruguay) por tamaño: el m² cuesta US$ 2.861 en 40 a 69 m² y US$ 1.310 en 150 m² o más (diciembre de 2026)](https://elbroker.github.io/aptologia-estudios-uruguay-f3584/precio-por-tamano-venta-prado-montevideo-uruguay.html) | <https://www.aptologia.com/estudios/precio-por-tamano-venta-prado-montevideo-uruguay> |
+| [Venta en Prado, Montevideo (Uruguay) según el número de baños: el m² va de US$ 1.471 (3 baños o más) a US$ 2.579 (1 baño) (diciembre de 2026)](https://elbroker.github.io/aptologia-estudios-uruguay-f3584/precio-por-banos-venta-prado-montevideo-uruguay.html) | <https://www.aptologia.com/estudios/precio-por-banos-venta-prado-montevideo-uruguay> |
 | [Venta en Prado, Montevideo (Uruguay): con balcón el m² cuesta 4,8 % más (diciembre de 2026)](https://elbroker.github.io/aptologia-estudios-uruguay-f3584/prima-balcon-venta-prado-montevideo-uruguay.html) | <https://www.aptologia.com/estudios/prima-balcon-venta-prado-montevideo-uruguay> |
 | [Venta en Prado, Montevideo (Uruguay): con gimnasio el m² cuesta 1,2 % menos (diciembre de 2026)](https://elbroker.github.io/aptologia-estudios-uruguay-f3584/prima-gimnasio-venta-prado-montevideo-uruguay.html) | <https://www.aptologia.com/estudios/prima-gimnasio-venta-prado-montevideo-uruguay> |
 | [Venta en Prado, Montevideo (Uruguay): con terraza el m² cuesta 8,4 % más (diciembre de 2026)](https://elbroker.github.io/aptologia-estudios-uruguay-f3584/prima-terraza-venta-prado-montevideo-uruguay.html) | <https://www.aptologia.com/estudios/prima-terraza-venta-prado-montevideo-uruguay> |
