@@ -1,4 +1,4 @@
-# Estudios de vivienda: Uruguay (1588 estudios abiertos de Aptología)
+# Estudios de vivienda: Uruguay (1589 estudios abiertos de Aptología)
 
 Estudios originales de [Aptología](https://www.aptologia.com) con datos abiertos (CC BY 4.0). Sitio: https://elbroker.github.io/aptologia-estudios-uruguay-f3584/
 
@@ -896,6 +896,7 @@ Estudios originales de [Aptología](https://www.aptologia.com) con datos abierto
 | [Venta en Cordón, Montevideo (Uruguay): con ascensor el m² cuesta 1,7 % más (diciembre de 2026)](https://elbroker.github.io/aptologia-estudios-uruguay-f3584/prima-ascensor-venta-cordon-montevideo-uruguay.html) | <https://www.aptologia.com/estudios/prima-ascensor-venta-cordon-montevideo-uruguay> |
 | [Venta en Cordón, Montevideo (Uruguay): con balcón el m² cuesta 10,3 % más (diciembre de 2026)](https://elbroker.github.io/aptologia-estudios-uruguay-f3584/prima-balcon-venta-cordon-montevideo-uruguay.html) | <https://www.aptologia.com/estudios/prima-balcon-venta-cordon-montevideo-uruguay> |
 | [Venta en Cordón, Montevideo (Uruguay): con gimnasio el m² cuesta 5,0 % más (diciembre de 2026)](https://elbroker.github.io/aptologia-estudios-uruguay-f3584/prima-gimnasio-venta-cordon-montevideo-uruguay.html) | <https://www.aptologia.com/estudios/prima-gimnasio-venta-cordon-montevideo-uruguay> |
+| [Venta en Cordón, Montevideo (Uruguay): con piscina el m² cuesta 12,8 % menos (diciembre de 2026)](https://elbroker.github.io/aptologia-estudios-uruguay-f3584/prima-piscina-venta-cordon-montevideo-uruguay.html) | <https://www.aptologia.com/estudios/prima-piscina-venta-cordon-montevideo-uruguay> |
 | [Venta en Cordón, Montevideo (Uruguay): con portería o vigilancia el m² cuesta 5,4 % más (diciembre de 2026)](https://elbroker.github.io/aptologia-estudios-uruguay-f3584/prima-porteria-venta-cordon-montevideo-uruguay.html) | <https://www.aptologia.com/estudios/prima-porteria-venta-cordon-montevideo-uruguay> |
 | [Venta en Cordón, Montevideo (Uruguay): con terraza el m² cuesta 4,9 % más (diciembre de 2026)](https://elbroker.github.io/aptologia-estudios-uruguay-f3584/prima-terraza-venta-cordon-montevideo-uruguay.html) | <https://www.aptologia.com/estudios/prima-terraza-venta-cordon-montevideo-uruguay> |
 | [Venta en Cordón, Montevideo (Uruguay): precio mediano US$ 147.550 y US$ 2.633 por m² (diciembre de 2026)](https://elbroker.github.io/aptologia-estudios-uruguay-f3584/indice-precios-venta-cordon-montevideo-uruguay.html) | <https://www.aptologia.com/estudios/indice-precios-venta-cordon-montevideo-uruguay> |
