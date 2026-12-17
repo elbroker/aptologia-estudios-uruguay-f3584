@@ -1,4 +1,4 @@
-# Estudios de vivienda: Uruguay (1700 estudios abiertos de Aptología)
+# Estudios de vivienda: Uruguay (1701 estudios abiertos de Aptología)
 
 Estudios originales de [Aptología](https://www.aptologia.com) con datos abiertos (CC BY 4.0). Sitio: https://elbroker.github.io/aptologia-estudios-uruguay-f3584/
 
@@ -661,6 +661,7 @@ Estudios originales de [Aptología](https://www.aptologia.com) con datos abierto
 | [Los avisos de alquiler en Parque Batlle, Montevideo (Uruguay) que se retiran duran 10 días publicados (mediana, diciembre de 2026)](https://elbroker.github.io/aptologia-estudios-uruguay-f3584/tiempo-publicado-alquiler-parque-batlle-montevideo-uruguay.html) | <https://www.aptologia.com/estudios/tiempo-publicado-alquiler-parque-batlle-montevideo-uruguay> |
 | [Los avisos de alquiler en Pocitos, Montevideo (Uruguay) que se retiran duran 7 días publicados (mediana, diciembre de 2026)](https://elbroker.github.io/aptologia-estudios-uruguay-f3584/tiempo-publicado-alquiler-pocitos-montevideo-uruguay.html) | <https://www.aptologia.com/estudios/tiempo-publicado-alquiler-pocitos-montevideo-uruguay> |
 | [Los avisos de alquiler en Prado, Montevideo (Uruguay) que se retiran duran 10 días publicados (mediana, diciembre de 2026)](https://elbroker.github.io/aptologia-estudios-uruguay-f3584/tiempo-publicado-alquiler-prado-montevideo-uruguay.html) | <https://www.aptologia.com/estudios/tiempo-publicado-alquiler-prado-montevideo-uruguay> |
+| [Los avisos de alquiler en Punta Carretas, Montevideo (Uruguay) que se retiran duran 6 días publicados (mediana, diciembre de 2026)](https://elbroker.github.io/aptologia-estudios-uruguay-f3584/tiempo-publicado-alquiler-punta-carretas-montevideo-uruguay.html) | <https://www.aptologia.com/estudios/tiempo-publicado-alquiler-punta-carretas-montevideo-uruguay> |
 | [Los avisos de alquiler en Punta del Este (Uruguay) que se retiran duran 8 días publicados (mediana, diciembre de 2026)](https://elbroker.github.io/aptologia-estudios-uruguay-f3584/tiempo-publicado-alquiler-punta-del-este-uruguay.html) | <https://www.aptologia.com/estudios/tiempo-publicado-alquiler-punta-del-este-uruguay> |
 | [Los avisos de alquiler en Tres Cruces, Montevideo (Uruguay) que se retiran duran 7 días publicados (mediana, diciembre de 2026)](https://elbroker.github.io/aptologia-estudios-uruguay-f3584/tiempo-publicado-alquiler-tres-cruces-montevideo-uruguay.html) | <https://www.aptologia.com/estudios/tiempo-publicado-alquiler-tres-cruces-montevideo-uruguay> |
 | [Los avisos de alquiler en Uruguay que se retiran duran 7 días publicados (mediana, diciembre de 2026)](https://elbroker.github.io/aptologia-estudios-uruguay-f3584/tiempo-publicado-alquiler-uruguay.html) | <https://www.aptologia.com/estudios/tiempo-publicado-alquiler-uruguay> |
