@@ -1,4 +1,4 @@
-# Estudios de vivienda: Uruguay (1799 estudios abiertos de Aptología)
+# Estudios de vivienda: Uruguay (1800 estudios abiertos de Aptología)
 
 Estudios originales de [Aptología](https://www.aptologia.com) con datos abiertos (CC BY 4.0). Sitio: https://elbroker.github.io/aptologia-estudios-uruguay-f3584/
 
@@ -1627,6 +1627,7 @@ Estudios originales de [Aptología](https://www.aptologia.com) con datos abierto
 | [Venta en Punta del Este (Uruguay) vs Yerba Buena (Argentina): Punta del Este (Uruguay) es 1,9 veces más cara en dólares (diciembre de 2026)](https://elbroker.github.io/aptologia-estudios-uruguay-f3584/comparar-venta-punta-del-este-uy-vs-yerba-buena-ar.html) | <https://www.aptologia.com/estudios/comparar-venta-punta-del-este-uy-vs-yerba-buena-ar> |
 | [Venta en Punta del Este (Uruguay) vs Zapallar (Chile): Zapallar (Chile) es 1,9 veces más cara en dólares (diciembre de 2026)](https://elbroker.github.io/aptologia-estudios-uruguay-f3584/comparar-venta-punta-del-este-uy-vs-zapallar-cl.html) | <https://www.aptologia.com/estudios/comparar-venta-punta-del-este-uy-vs-zapallar-cl> |
 | [Venta en Punta del Este (Uruguay) vs Zapopan (México): Punta del Este (Uruguay) es 1,2 veces más cara en dólares (diciembre de 2026)](https://elbroker.github.io/aptologia-estudios-uruguay-f3584/comparar-venta-punta-del-este-uy-vs-zapopan-mx.html) | <https://www.aptologia.com/estudios/comparar-venta-punta-del-este-uy-vs-zapopan-mx> |
+| [Venta en Punta del Este (Uruguay) vs Zaragoza (España): Punta del Este (Uruguay) es 1,7 veces más cara en dólares (diciembre de 2026)](https://elbroker.github.io/aptologia-estudios-uruguay-f3584/comparar-venta-punta-del-este-uy-vs-zaragoza-es.html) | <https://www.aptologia.com/estudios/comparar-venta-punta-del-este-uy-vs-zaragoza-es> |
 | [Venta en Punta del Este (Uruguay): Balneario Buenos Aires es el barrio más barato (US$ 235.000) y Golf el más caro (US$ 1.600.000) (diciembre de 2026)](https://elbroker.github.io/aptologia-estudios-uruguay-f3584/barrios-mas-baratos-y-caros-venta-punta-del-este-uruguay.html) | <https://www.aptologia.com/estudios/barrios-mas-baratos-y-caros-venta-punta-del-este-uruguay> |
 | [Venta en Punta del Este (Uruguay): con ascensor el m² cuesta 1,9 % más (diciembre de 2026)](https://elbroker.github.io/aptologia-estudios-uruguay-f3584/prima-ascensor-venta-punta-del-este-uruguay.html) | <https://www.aptologia.com/estudios/prima-ascensor-venta-punta-del-este-uruguay> |
 | [Venta en Punta del Este (Uruguay): con balcón el m² cuesta 0,1 % menos (diciembre de 2026)](https://elbroker.github.io/aptologia-estudios-uruguay-f3584/prima-balcon-venta-punta-del-este-uruguay.html) | <https://www.aptologia.com/estudios/prima-balcon-venta-punta-del-este-uruguay> |
